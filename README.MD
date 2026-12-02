@@ -1,1 +1,1 @@
-[![Tela](miranha.png)]
+![Tela](miranha.png)
